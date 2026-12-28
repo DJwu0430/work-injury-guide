@@ -134,7 +134,7 @@ function screeningResult(){
  }).join('');
  return '<h1>我的職災行動清單</h1><p>最後更新：<span id="checklist-updated-on">'+esc(checklist.updatedOn)+'</span>。下次請用同一裝置、同一瀏覽器開啟原網址。</p>'+button('screen-edit','更新我的狀況',true)+checklistStatus()+
  '<h2>接下來可以做什麼</h2><p>你可以先處理目前最需要的事項，不必照清單順序進行。完成後，勾選「標記為已處理」。</p>'+
- '<p class="pas-help"><strong>不確定下一步怎麼做？</strong> <a href="#pas-offices" data-go="pas-offices">找各縣市職災專服員</a>，可諮詢職災權益、就醫與復工問題。</p>'+
+ '<p class="pas-help" style="color:#C00000"><strong>不確定下一步怎麼做？</strong> <a href="#pas-offices" data-go="pas-offices" style="color:inherit;font-weight:700;text-decoration:underline">找各縣市職災專服員</a>，可諮詢職災權益、就醫與復工問題。</p>'+
  actions+
  card('我的給付與補助追蹤','<p>可逐項記錄進度。到「查看相關給付與補助」調整要追蹤的項目。</p>'+(actionIds.has('money')?'':button('screen-benefits','查看相關給付與補助'))+(claims||'<p>目前沒有追蹤項目。</p>'))+
  (previousActions?'<details class="glossary"><summary>先前狀況的已處理事項</summary>'+previousActions+'</details>':'')+
