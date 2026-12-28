@@ -1,12 +1,10 @@
-const pasOfficialUrl = 'https://www.osha.gov.tw/48110/48363/133471/133524/';
 const pasCities = [...new Set(pasOffices.map(([, address]) => address.slice(0, 3)))];
 
 function pasLookupPage() {
  return '<h1>各縣市職災專服員（PAS）服務窗口</h1>'+
-  '<label for="pas-city">選擇縣市</label><select id="pas-city"><option value="">請選擇縣市</option>'+
+  '<label for="pas-city" style="font-size:2em">選擇縣市</label><select id="pas-city" style="font-size:2em;max-width:100%"><option value="">請選擇縣市</option>'+
   pasCities.map(city => '<option>'+esc(city)+'</option>').join('')+'</select>'+
-  '<div id="pas-results"></div>'+
-  '<p><a href="'+pasOfficialUrl+'" target="_blank" rel="noopener noreferrer">查看職安署官方窗口名單</a></p>';
+  '<div id="pas-results"></div>';
 }
 
 function startPasLookup() {
