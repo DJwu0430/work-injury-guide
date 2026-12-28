@@ -60,6 +60,8 @@
 <script src="hospital-map.js"></script>
 <script src="benefits.js"></script>
 <script src="glossary.js"></script>
+<script src="pas-offices.js"></script>
+<script src="pas-map.js"></script>
 <script src="screening.js"></script>
 <script>
 const app=document.querySelector('#app');
@@ -150,6 +152,7 @@ function render(page){
  if(page==='screening')html=screeningForm();
  if(page==='hospital-medical'||page==='hospital-rehab')html=hospitalLookupPage(page);
  if(page==='screen-result'){state.screenActive=true;html=screeningResult();}
+ if(page==='pas-offices')html=pasLookupPage();
  if(page==='screen-edit')html=checklistEdit();
  if(page==='home')html='<h1>現在，你需要什麼協助？</h1><div class="grid entry-grid">'+
  '<button type="button" class="card" data-go="'+(checklist?'screen-edit':'screen-start')+'"><strong>我可能遇到職災</strong><small>剛受傷，或懷疑身體的不適和工作有關。</small></button>'+
@@ -208,6 +211,7 @@ function render(page){
  }
  app.innerHTML='<button type="button" class="page-back" data-go="back" '+(previousViews.length?'':'disabled')+'>返回上一頁</button>'+html+'<div id="storage-status" role="status">'+esc(storageMessage)+'</div>';
  if(page==='hospital-medical'||page==='hospital-rehab')startHospitalLookup();
+ if(page==='pas-offices')startPasLookup();
  const heading=app.querySelector('h1');
  heading.tabIndex=-1;heading.focus();
  window.scrollTo(0,0);
@@ -230,6 +234,7 @@ deleteDialog.addEventListener('close',()=>{
  }
 });
 app.addEventListener('click',async e=>{
+ if(e.target.closest('a[data-go="pas-offices"]')){e.preventDefault();navigate("pas-offices");return;}
  const lookup=e.target.closest('[data-hospital-lookup]');
  if(lookup){e.preventDefault();navigate(lookup.dataset.hospitalLookup);return;}
  const b=e.target.closest('button');if(!b)return;
