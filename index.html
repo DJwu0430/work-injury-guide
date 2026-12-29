@@ -201,7 +201,14 @@ function render(page){
  const summary=r?'回報日期：'+r.reportedOn+'\n'+reviewText(r):'工作安排：'+(state.plan||'尚未填寫')+'\n安排設定日期：'+(state.planSetOn||'未設定')+'\n下次檢視：'+(state.date||'未設定');
  html='<h1>我的復工紀錄</h1>'+button('review','新增復工回報',true)+button('plan',state.plan?'修改目前工作安排':'填寫工作安排')+card('目前工作安排','<pre>'+esc(state.plan||'尚未填寫')+'</pre><p>安排設定日期：'+esc(state.planSetOn||'未設定')+'</p><p>下次檢視：'+esc(state.date||'未設定')+'</p>'+(state.plan||state.planSetOn||state.date?'<button type="button" class="danger" data-clear-plan>清除工作安排</button>':''))+card('歷次復工回報',history)+card(r?'最近一次回報摘要':'可分享摘要','<pre id="summary">'+esc(summary)+'</pre><button id="copy">複製摘要</button><span id="copy-status" role="status"></span>')+(r?card('回報後可以做什麼','<p>'+(r.adjust==='1'||r.adjust==='2'?'帶著原約定與實際情況，找職場窗口確認工作安排。':r.adjust==='3'?'先和職場窗口討論可調整的任務及檢視日期。':'若目前的安排可行，可以記下做得好的調整，留待下次檢視。')+'</p><p>若工作困難持續，或已影響工時，可把摘要帶給原服務團隊討論。</p>'+link('rehab')):'')+button('resources','找服務');
  }
- if(page==='resources')html='<h1>找服務</h1><p>官方窗口可直接開啟。下方外部服務為展示用類型。</p><div class="grid">'+card('官方與認可資源','<p>'+link('medical')+'<br>'+link('rehab')+'<br>'+link('local')+'</p>')+card('物理治療所','<p>想找動作或活動困難的專業協助。正式資源卡會列服務地區、費用及預約方式。</p>')+card('健康促進方案','<p>想了解體能、工作習慣或工位改善方案。正式資源卡會標明個人能否報名。</p>')+card('員工協助方案（EAP）','<p>想找心理支持或工作壓力諮詢。可先向公司確認有無方案、使用資格與保密範圍。</p>')+'</div>';
+ if(page==='resources')html='<h1>找服務</h1><p>官方窗口可直接開啟。下方外部服務為展示用類型。</p><div class="grid">'+card('官方與認可資源','<p>'+link('medical')+'<br>'+link('rehab')+'<br>'+link('local')+'</p>')+card('財團法人職業災害預防及重建中心',
+  '<p>想了解職災後怎麼就醫、申請給付，或尋求復工協助？可以從這些資源開始查找。</p>'
+  +'<p>'
+  +'<a href="https://www.coapre.org.tw/tw/resources-download-content/461aB7119F61" target="_blank" rel="noopener noreferrer">查看《職災資源補給站》手冊</a><br>'
+  +'<a href="https://www.coapre.org.tw/tw/resources-download" target="_blank" rel="noopener noreferrer">瀏覽更多職災相關資料</a><br>'
+  +'<a href="https://www.coapre.org.tw/tw/" target="_blank" rel="noopener noreferrer">前往職災中心官網</a>'
+  +'</p>')
+ +card('物理治療所','<p>想找動作或活動困難的專業協助。正式資源卡會列服務地區、費用及預約方式。</p>')+card('健康促進方案','<p>想了解體能、工作習慣或工位改善方案。正式資源卡會標明個人能否報名。</p>')+card('員工協助方案（EAP）','<p>想找心理支持或工作壓力諮詢。可先向公司確認有無方案、使用資格與保密範圍。</p>')+'</div>';
  if(state.screenActive&&['plan','review','record'].includes(page))html+=button('screen-result','回我的行動清單');
  const glossaryPage={'screen-result':'result','injury-help':'resources','prepare-help':'result'}[page]??page;
  const terms=glossaryTermsByPage[glossaryPage];
