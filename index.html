@@ -170,7 +170,7 @@ function render(page){
  html=(recommended?button('screen-result','回我的行動清單'):'')+'<h1>職災權益查詢</h1><p>依情況找給付、津貼與補助。個案的請領條件與期限請向受理窗口確認。</p>'+button('all-benefits','看全部項目')+'<label>選擇類別 <select id="benefit-group"><option value="all">全部類別</option>'+benefitGroups.map((name,i)=>'<option value="'+i+'" '+(selected===String(i)?'selected':'')+'>'+name+'</option>').join('')+'</select></label>'+glossaryMarkup(shownTerms)+'<p><small>雇主依法應加保但未申報時，仍可向勞保局確認職保給付途徑。</small></p><div class="grid">'+(cards||'<p>這個類別目前沒有相符項目。可以查看所有權益。</p>')+'</div>'+(trackingDefaults?checklistStatus():'');
  }
  if(page==='injury-help')html='<h1>剛受傷，或懷疑和工作有關</h1><div class="grid">'+
- card('就醫與釐清原因','<p>若身體需要處理，先就醫。若想確認症狀是否和工作有關，可整理工作內容、症狀開始時間和已有的就醫資料，向職業傷病門診詢問。</p>'+link('medical'))+
+ card('就醫與釐清原因','<p>若身體需要處理，先就醫。若想確認症狀是否和工作有關，可整理工作內容、症狀開始時間和完整就醫紀錄，向職業傷病門診詢問。</p>'+link('medical'))+
  card('找人協助','<p>不確定要先處理什麼，可以向所在縣市的職災服務窗口詢問。</p>'+link('local'))+'</div><p>'+button('screen-start','回答幾題，找出我的下一步',true)+'</p>';
  if(page==='prepare-help')html='<h1>你目前在哪個復工階段？</h1><p>'+
  button('rtw-preparing','我正在準備復工',true)+button('rtw-working','我已經開始工作',true)+'</p>';
@@ -219,12 +219,19 @@ function render(page){
   '<p>如果復工後有些工作做起來吃力，可和雇主討論調整工作流程、設備或工具。</p>'
   +'<p><strong>可額外申請職務再設計服務資源的對象</strong>包括身心障礙者、中高齡者、高齡者、特定產業勞工，以及部分未取得身心障礙證明者，例如經醫療院所診斷有失智症、精神疾病或單側聽損者，以及身心障礙特教生。詳情請洽地方政府勞工主管機關</p>')
   +card('心理健康支持',
-  '<p>如果受傷後因工作、收入或復工感到壓力，可查詢勞工心理諮商服務及就近的諮商據點。</p>'
-  +'<p><a href="https://ohh.coapre.org.tw/home" target="_blank" rel="noopener noreferrer">查勞工心理諮商服務</a></p>')
+  '<p>如果受傷後因工作、收入或復工感到壓力，可以找勞工心理諮商，也可以查詢所在地的社區心理諮商服務。</p>'
+  +'<p><a href="https://ohh.coapre.org.tw/home" target="_blank" rel="noopener noreferrer">查勞工心理諮商服務</a><br>'
+  +'<a href="https://dep.mohw.gov.tw/domhaoh/cp-4558-69568-107.html" target="_blank" rel="noopener noreferrer">查各縣市社區心理諮商</a><br>'
+  +'<a href="https://dep.mohw.gov.tw/domhaoh/np-7168-107.html" target="_blank" rel="noopener noreferrer">查青壯世代心理健康支持方案</a></p>'
+  +'<details><summary>電話與文字協談</summary>'
+  +'<ul>'
+  +'<li>想透過電話聊聊，可撥打 <a href="tel:1980">1980 張老師專線</a>。</li>'
+  +'<li>如果比較習慣打字，可查看 <a href="https://www.lifeline.org.tw/about/service" target="_blank" rel="noopener noreferrer">台北市生命線「療心室」文字協談</a>。</li>'
+  +'</ul></details>')
   +card('社福與急難救助',
   '<p>如果職災後收入中斷，生活開銷一時難以負擔，可撥打 <strong>1957 福利諮詢專線</strong>，詢問急難救助及就近的社福窗口。</p>')
   +card('移工與民間支持',
-  '<p>移工遇到職災、薪資或其他勞動權益問題，可撥打 <strong>1955 勞工諮詢申訴專線</strong>，也可向 <strong>TIWA 台灣國際勞工協會</strong>詢問個案協助。</p>'
+  '<p>移工遇到職災、薪資或其他勞動權益問題，可撥打 <strong>1955 勞工諮詢申訴專線</strong>，也可向 <strong>TIWA 台灣國際勞工協會</strong>尋求協助。</p>'
   +'<p><a href="https://tiwa.org.tw/tiwa%E5%B7%A5%E4%BD%9C/%E7%A7%BB%E5%B7%A5%E5%80%8B%E6%A1%88%E6%9C%8D%E5%8B%99/" target="_blank" rel="noopener noreferrer">TIWA 移工個案服務</a></p>')
   +card('物理治療所','<p>想找動作或活動困難的專業協助。正式資源卡會列服務地區、費用及預約方式。</p>')
   +card('健康促進方案','<p>想了解體能、工作習慣或工位改善方案。正式資源卡會標明個人能否報名。</p>')
