@@ -137,7 +137,7 @@ function screeningResult(){
   button('screen-edit','更新我的狀況',true)+checklistStatus()+
   '<p class="pas-help" style="color:#a40000;background:#fff;border-left:4px solid #a40000;padding:12px 14px;margin:20px 0 24px">'+
   '<strong>不確定下一步怎麼做？</strong><br>'+
-  '<a href="#pas-offices" data-go="pas-offices" style="color:inherit;font-weight:700;text-decoration:underline">找各縣市職災專服員</a><br>'+
+  '<a href="#pas-offices" data-go="pas-offices" style="display:inline-block;background:#a40000;color:#fff;font-size:1.1em;font-weight:700;line-height:1.4;padding:12px 16px;margin:8px 0;border-radius:8px;text-decoration:none">直接找各縣市職災專服員 →</a><br>'+
   '可諮詢職災權益、就醫與復工問題。</p>'+
   '<h2>接下來可以做什麼</h2>'+
   '<p>你可以先處理目前最需要的事項，不必照清單順序進行。完成後，勾選「標記為已處理」。</p>'+
