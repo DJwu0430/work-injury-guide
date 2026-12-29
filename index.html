@@ -210,7 +210,24 @@ function render(page){
   +'<a href="https://www.coapre.org.tw/tw/resources-download" target="_blank" rel="noopener noreferrer">瀏覽更多職災相關資料</a><br>'
   +'<a href="https://www.coapre.org.tw/tw/" target="_blank" rel="noopener noreferrer">前往職災中心官網</a>'
   +'</p>')
- +card('物理治療所','<p>想找動作或活動困難的專業協助。正式資源卡會列服務地區、費用及預約方式。</p>')+card('健康促進方案','<p>想了解體能、工作習慣或工位改善方案。正式資源卡會標明個人能否報名。</p>')+card('員工協助方案（EAP）','<p>想找心理支持或工作壓力諮詢。可先向公司確認有無方案、使用資格與保密範圍。</p>')+'</div>';
+  +card('法律諮詢與勞資調解',
+  '<p>對公傷病假、薪資或雇主補償有疑問，可以先向法律扶助基金會諮詢。若已和雇主發生爭議，也可查詢勞資調解的申請方式。</p>'
+  +'<p><a href="https://www.laf.org.tw/" target="_blank" rel="noopener noreferrer">法律扶助基金會</a><br>'
+  +'<a href="https://www.mol.gov.tw/1607/28162/28296/28410/28412/?" target="_blank" rel="noopener noreferrer">查勞資爭議調解</a></p>')
+ +card('工作調整與職務再設計',
+  '<p>如果復工後有些工作做起來吃力，可和雇主討論調整工作流程、設備或工具。</p>'
+  +'<p><strong>可額外申請職務再設計服務資源的對象</strong>包括身心障礙者、中高齡者、高齡者、特定產業勞工，以及部分未取得身心障礙證明者，例如經醫療院所診斷有失智症、精神疾病或單側聽損者，以及身心障礙特教生。</p>')
+ +card('心理健康支持',
+  '<p>如果受傷後因工作、收入或復工感到壓力，可查詢勞工心理諮商服務及就近的諮商據點。</p>'
+  +'<p><a href="https://ohh.coapre.org.tw/home" target="_blank" rel="noopener noreferrer">查勞工心理諮商服務</a></p>')
+ +card('社福與急難救助',
+  '<p>如果職災後收入中斷，生活開銷一時難以負擔，可撥打 <strong>1957 福利諮詢專線</strong>，詢問急難救助及就近的社福窗口。</p>')
+ +card('移工與民間支持',
+  '<p>移工遇到職災、薪資或其他勞動權益問題，可撥打 <strong>1955 勞工諮詢申訴專線</strong>，也可向 <strong>TIWA 台灣國際勞工協會</strong>詢問個案協助。</p>'
+  +'<p><a href="https://tiwa.org.tw/tiwa%E5%B7%A5%E4%BD%9C/%E7%A7%BB%E5%B7%A5%E5%80%8B%E6%A1%88%E6%9C%8D%E5%8B%99/" target="_blank" rel="noopener noreferrer">TIWA 移工個案服務</a></p>')
+ +card('物理治療所','<p>想找動作或活動困難的專業協助。正式資源卡會列服務地區、費用及預約方式。</p>')
+ +card('健康促進方案','<p>想了解體能、工作習慣或工位改善方案。正式資源卡會標明個人能否報名。</p>')
+ +card('員工協助方案（EAP）','<p>想找心理支持或工作壓力諮詢。可先向公司確認有無方案、使用資格與保密範圍。</p>')+'</div>';
  if(state.screenActive&&['plan','review','record'].includes(page))html+=button('screen-result','回我的行動清單');
  const glossaryPage={'screen-result':'result','injury-help':'resources','prepare-help':'result'}[page]??page;
  const terms=glossaryTermsByPage[glossaryPage];
