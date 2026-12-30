@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#163b32">
+<title>職災資源補給站</title>
+<style>
+:root{--ink:#15342b;--muted:#4c6258;--paper:#f7f7ef;--white:#fffefa;--line:#d9e2d5;--green:#1d513e;--lime:#e1edaa;--shadow:0 14px 42px #16392b12}
+*{box-sizing:border-box}html{scroll-padding-top:78px}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.65}button,input{font:inherit}button,a,input{touch-action:manipulation}a{color:var(--green)}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #487424;outline-offset:4px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.site-nav{position:sticky;top:0;z-index:4;background:var(--paper);border-bottom:1px solid var(--line)}.nav-inner{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{text-decoration:none;font-weight:820;white-space:nowrap}.nav-links{display:flex;gap:6px;overflow:auto}.nav-links a{white-space:nowrap;padding:9px 12px;border-radius:10px;text-decoration:none;font-size:.9rem}.nav-links a:hover,.chip:hover{background:var(--lime)}.hero{background:#163b32;color:#fcfff0;padding:62px 0 54px}.hero-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:54px;align-items:center}.hero h1{font-size:clamp(2.25rem,6vw,5.25rem);line-height:1.08;margin:0 0 16px;letter-spacing:-.055em}.hero p{color:#d3e5d5;margin:0 0 24px}.cover{width:min(100%,245px);max-height:320px;object-fit:contain;border-radius:8px;justify-self:center;box-shadow:0 12px 36px #08201495}.search{display:flex;gap:8px;background:white;border-radius:14px;padding:6px;max-width:620px}.search input{width:100%;min-width:0;padding:10px;border:0;color:var(--ink);background:white}.search button,.zoom-btn,.pager button,.view button{border:1px solid var(--line);border-radius:9px;background:var(--white);color:var(--ink);min-height:42px;padding:6px 12px;white-space:nowrap}.search button{background:var(--lime);border:0;font-weight:750}.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 36px}.entry{display:block;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--white);text-decoration:none;box-shadow:var(--shadow)}.entry:hover{border-color:var(--green)}.entry small,.eyebrow{color:var(--muted);font-weight:700}.entry strong{display:block;font-size:1.13rem;margin-top:3px}.section{margin:38px 0 54px}.section h2{font-size:clamp(1.55rem,4vw,2.5rem);line-height:1.23;margin:5px 0 16px}.chips,.page-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.chip{display:inline-flex;align-items:center;text-decoration:none;border:1px solid var(--line);border-radius:11px;padding:7px 11px;min-height:42px;background:var(--white)}.page-links{margin-top:12px}.page-links a{min-width:43px;justify-content:center}.page-links .active{background:var(--lime);border-color:#7f9652;font-weight:750}.pages{margin-bottom:13px}.pages summary{cursor:pointer;padding:9px 0;color:var(--green);width:fit-content}.reader,.results{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:clamp(14px,3vw,30px);box-shadow:var(--shadow)}.reader-head{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap;margin-bottom:12px}.reader h3{font-size:1.35rem;line-height:1.35;margin:3px 0}.view{display:flex;gap:6px}.view [aria-pressed=true]{background:var(--lime);border-color:#849859}.copy{max-width:690px;margin:auto;font-size:1.06rem;line-height:1.9;overflow-wrap:anywhere}.copy p{margin:.35em 0 .65em}.copy h4{font-size:1.13em;margin:1em 0 .3em}.original{margin:0 auto;text-align:center;max-width:770px}.original img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}.original figcaption{margin:10px 0}.pager{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:18px;margin-top:16px;border-top:1px solid var(--line)}.pager button:disabled{opacity:.42;cursor:default}.source-links{margin-top:13px;overflow-wrap:anywhere}.source-links summary{cursor:pointer}.results{margin-top:22px}.results ol{padding-left:24px}.results li{padding:7px 0;border-bottom:1px solid var(--line)}.results li p{margin:2px 0;font-size:.9rem;color:var(--muted);overflow-wrap:anywhere}mark{background:var(--lime);color:var(--ink)}footer{padding:28px 0 36px;border-top:1px solid var(--line);color:var(--muted)}footer p{margin:6px 0}dialog{width:min(100vw,1060px);height:95dvh;max-width:none;max-height:none;border:0;border-radius:14px;padding:0;background:var(--paper)}dialog::backdrop{background:#091810cd}.zoom-tools{display:flex;gap:8px;position:sticky;top:0;padding:8px;background:var(--paper);z-index:2}.zoom-surface{height:calc(100% - 58px);overflow:auto}.zoom-surface img{display:block;max-width:none;margin:0 auto}[hidden]{display:none!important}
+@media(max-width:640px){html{scroll-padding-top:104px}.wrap{width:calc(100% - 28px)}.nav-inner{display:block;padding:7px 0}.nav-links{margin:1px -4px 0}.nav-links a{padding:6px 8px}.hero{padding:24px 0}.hero-grid{grid-template-columns:minmax(0,1fr) 77px;gap:12px}.hero h1{font-size:clamp(1.7rem,7vw,2.45rem);letter-spacing:-.035em;margin-bottom:8px}.hero p{font-size:.9rem;margin:0}.search{grid-column:1/-1}.entry-grid{grid-template-columns:1fr;gap:7px;margin:14px 0 24px}.entry{padding:9px 12px;display:grid;grid-template-columns:5em 1fr;gap:8px;align-items:center}.entry small{font-size:.8rem}.entry strong{font-size:.97rem;margin:0}.section{margin:28px 0 40px}.copy{font-size:1rem}.reader-head{gap:6px}.chip{font-size:.9rem}.reader,.results{border-radius:14px}}
+
+.nav-links [aria-current=page]{background:var(--lime);font-weight:750}
+.original.spread{max-width:1040px}
+body:not([data-chapter=guide]) .hero{padding:20px 0}
+body:not([data-chapter=guide]) .hero-grid{display:block}
+body:not([data-chapter=guide]) .hero-grid>div,body:not([data-chapter=guide]) .cover{display:none}
+@media(max-width:640px){.nav-links a{font-size:.86rem}.original.spread figcaption{margin-top:0}}
+
+.hero-cover{display:grid;justify-items:center;gap:10px;text-align:center;min-width:0}
+.hero-cover a{color:#fcfff0;font-size:.9rem;display:flex;align-items:center;justify-content:center;min-height:44px;text-underline-offset:.22em}
+.hero-cover a:focus-visible{outline-color:#e1edaa}
+@media(max-width:640px){
+  .hero-grid{grid-template-columns:minmax(0,1fr) minmax(100px,30%)}
+  .hero-cover{gap:4px}
+}
+</style>
+</head>
+<body id="top" data-chapter="guide">
+<header class="site-nav"><div class="wrap nav-inner"><a class="brand" href="./">職災資源補給站</a><nav class="nav-links" aria-label="章節"><a href="./">手冊導讀</a><a href="./before/">職災前</a><a href="./during/">職災中</a><a href="./after/">職災後</a><a href="./../">回首頁</a></nav></div></header>
+<div class="hero"><div class="wrap hero-grid">
+<div><h1>職災資源補給站</h1><p>預防與安全作業・事故處理與給付・復健與就業</p></div>
+<div class="hero-cover">
+<img class="cover" id="cover-art" alt="《職災資源補給站》手冊封面">
+<a href="https://www.coapre.org.tw/tw/resources-download-content/461aB7119F61" target="_blank" rel="noopener noreferrer">查看《職災資源補給站》手冊</a>
+</div>
+<form class="search" role="search" id="search"><input id="query" type="search" placeholder="搜尋手冊，例如公傷病假、職能復健" aria-label="搜尋手冊全文"><button>搜尋</button></form>
+</div></div>
+<main class="wrap">
+<section class="results" id="results" hidden aria-label="搜尋結果"><strong id="result-count" aria-live="polite"></strong><ol id="result-list"></ol></section>
+
+<div id="sections"></div>
+</main>
+<footer><div class="wrap"><p>內容與圖表來源為《職災資源補給站》二版 PDF。</p><p><a href="./#p-colophon">查看原書出版資訊</a>　<a href="#top">回頁首</a></p></div></footer>
+<dialog id="zoom" aria-label="放大手冊原頁"><div class="zoom-tools"><button class="zoom-btn" id="close-zoom">關閉</button><button class="zoom-btn" id="minus" aria-label="縮小">－</button><button class="zoom-btn" id="plus" aria-label="放大">＋</button><button class="zoom-btn" id="fit">符合寬度</button></div><div class="zoom-surface"><img id="zoom-image" alt=""></div></dialog>
+<script src="./handbook-data.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const lookup=new Map(data.pages.map(page=>[page.id,page]));
+const elem=(tag,value,cls)=>{const node=document.createElement(tag);if(value)node.textContent=value;if(cls)node.className=cls;return node};
+const link=(label,href,cls)=>{const a=elem('a',label,cls);a.href=href;return a};
+const readers=new Map();
+const handbookRoot=new URL('./',location.href);
+const routes=Object.fromEntries([['guide',''],['before','before/'],['during','during/'],['after','after/']].map(([key,path])=>[key,new URL(path,handbookRoot).pathname]));
+const current=document.body.dataset.chapter;
+const spreadLookup=new Map(data.spreads.flatMap(spread=>[spread.id,...spread.aliases].map(alias=>[alias,spread])));
+const guidePages=[lookup.get('cover'),...data.spreads,lookup.get('back')];
+const pageHref=page=>routes[page.group]+'#p-'+page.id;
+for(const a of document.querySelectorAll('.nav-links a')){
+  if(a.pathname===routes[current])a.setAttribute('aria-current','page');
+}
+
+const labelOf=page=>/^\d+$/.test(page.id)?'第 '+Number(page.id)+' 頁':page.title;
+$('cover-art').src=lookup.get('cover').img;
+for(const [id,title,stage,topics] of data.groups){
+  if(id!==current)continue;
+  const pages=id==='guide'?guidePages:data.pages.filter(page=>page.group===id);
+  const group=elem('section',null,'section');group.id=id;
+  group.append(elem('div',stage,'eyebrow'),elem('h2',title));
+  const chips=elem('nav',null,'chips');chips.setAttribute('aria-label',title+'主題');
+  for(const [label,key] of topics) chips.append(link(label,pageHref((id==='guide'&&spreadLookup.get(key))||lookup.get(key)),'chip'));
+  group.append(chips);
+  const all=elem('details',null,'pages');all.append(elem('summary','查看本章全部頁碼'));
+  const list=elem('nav',null,'page-links');
+  for(const page of pages) list.append(link(/^\d+$/.test(page.id)?String(Number(page.id)):page.title,pageHref(page),'chip'));
+  all.append(list);group.append(all);
+  const reader=elem('article',null,'reader');reader.id='reader-'+id;group.append(reader);
+  $('sections').append(group);
+  readers.set(id,{reader,pages,list});
+  render(pages.find(p=>p.id===topics[0][1])||pages[0]);
+}
+function render(page,mode=page.visual?'original':'text'){
+  const {reader,pages,list}=readers.get(page.group);
+  reader.dataset.page=page.id;
+  for(const a of list.children){const active=a.hash==='#p-'+page.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+  const head=elem('div',null,'reader-head');
+  const heading=elem('div');heading.append(elem('div',labelOf(page),'eyebrow'));
+  if(page.title!==labelOf(page))heading.append(elem('h3',page.title));
+  head.append(heading);
+  const view=elem('div',null,'view');
+  for(const [key,label] of [['text','文字閱讀'],['original','手冊原頁']]){
+    if(key==='text'&&!page.copy.length)continue;
+    const button=elem('button',label);button.setAttribute('aria-pressed',String(mode===key));
+    button.onclick=()=>{render(page,key);readers.get(page.group).reader.querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+    view.append(button);
+  }
+  head.append(view);
+  reader.replaceChildren(head);
+  if(mode==='text'&&page.copy.length){
+    const copy=elem('div',null,'copy');
+    if(page.visual) copy.append(elem('p','圖表與欄位配置請見手冊原頁。','eyebrow'));
+    for(const [tag,value] of page.copy)copy.append(elem(tag,value));
+    reader.append(copy);
+  }else{
+    const fig=elem('figure',null,page.spread?'original spread':'original');
+    const img=elem('img');img.src=page.img;img.alt='《職災資源補給站》'+labelOf(page);img.loading='lazy';img.width=page.spread?1190:595;img.height=842;
+    const caption=elem('figcaption');
+    const button=elem('button','放大原頁','zoom-btn');button.onclick=()=>openZoom(page,button);
+    caption.append(button);fig.append(caption,img);reader.append(fig);
+    img.addEventListener('click',()=>openZoom(page,button));
+  }
+  if(page.links.length){
+    const details=elem('details',null,'source-links');details.append(elem('summary','原書連結'));
+    const ul=elem('ul');
+    for(const uri of page.links){const li=elem('li');const a=link(uri,uri);a.target='_blank';a.rel='noopener noreferrer';li.append(a);ul.append(li)}
+    details.append(ul);reader.append(details);
+  }
+  const index=pages.indexOf(page);
+  const pager=elem('nav',null,'pager');pager.setAttribute('aria-label','翻頁');
+  for(const [offset,label] of [[-1,'← 上一頁'],[1,'下一頁 →']]){
+    const button=elem('button',label);
+    if(offset===1)pager.append(elem('span',String(index+1)+' / '+pages.length,'eyebrow'));
+    button.disabled=!pages[index+offset];
+    button.onclick=()=>location.hash='#p-'+pages[index+offset].id;
+    pager.append(button);
+  }
+  reader.append(pager);
+}
+function route(){
+  const id=location.hash.slice(1);
+  if(!id.startsWith('p-'))return;
+  const key=id.slice(2);
+  const original=lookup.get(key);
+  const page=(current==='guide'&&original?.group!=='before'&&spreadLookup.get(key))||original||spreadLookup.get(key);
+  if(!page)return;
+  if(page.group!==current){location.replace(pageHref(page));return;}
+  render(page);
+  const reader=readers.get(page.group).reader;
+  reader.tabIndex=-1;
+  reader.focus({preventScroll:true});
+  reader.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',route);
+document.addEventListener('click',event=>{
+  const a=event.target.closest('a');
+  if(a&&a.pathname===location.pathname&&a.hash===location.hash&&a.hash.startsWith('#p-')){event.preventDefault();route()}
+});
+const compact=value=>value.normalize('NFKC').replace(/\s+/g,'').toLowerCase();
+const index=data.pages.map(page=>({page,text:compact(page.raw),copy:compact(page.copy.map(([,text])=>text).join(' '))}));
+function search(){
+  const q=compact($('query').value);
+  $('results').hidden=!q;
+  $('result-list').replaceChildren();
+  if(!q)return;
+  const hits=index.filter(item=>item.text.includes(q)||item.copy.includes(q));
+  $('result-count').textContent=hits.length?'找到 '+hits.length+' 頁':'沒有符合的頁面';
+  for(const {page,text,copy} of hits){
+    const body=text.includes(q)?text:copy;
+    const start=body.indexOf(q);
+    const li=elem('li');li.append(link(labelOf(page)+(page.title===labelOf(page)||page.title.startsWith('手冊第')?'':' · '+page.title),pageHref(page)));
+    const p=elem('p');p.append((start>35?'…':'')+body.slice(Math.max(0,start-35),start),elem('mark',body.slice(start,start+q.length)),body.slice(start+q.length,start+q.length+55)+(start+q.length+55<body.length?'…':''));
+    li.append(p);$('result-list').append(li);
+  }
+}
+$('search').addEventListener('submit',event=>{event.preventDefault();search();if(!$('results').hidden)$('results').scrollIntoView()});
+$('query').addEventListener('input',search);
+let scale=1, opener;
+const surface=document.querySelector('.zoom-surface');
+function resizeZoom(){ $('zoom-image').style.width=Math.round(surface.clientWidth*scale)+'px' }
+function openZoom(page,button){
+  opener=button;scale=page.spread&&window.innerWidth<600?1.6:1;$('zoom-image').src=page.img;$('zoom-image').alt=labelOf(page)+'放大圖';$('zoom').showModal();resizeZoom();surface.scrollTo(0,0);
+}
+$('plus').onclick=()=>{scale=Math.min(4,scale*1.4);resizeZoom()};
+$('minus').onclick=()=>{scale=Math.max(1,scale/1.4);resizeZoom()};
+$('fit').onclick=()=>{scale=1;resizeZoom()};
+$('close-zoom').onclick=()=>$('zoom').close();
+$('zoom').addEventListener('close',()=>opener?.focus());
+window.addEventListener('resize',()=>{if($('zoom').open)resizeZoom()});
+route();
+</script>
+</body>
+</html>
